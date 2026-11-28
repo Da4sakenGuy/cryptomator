@@ -151,7 +151,7 @@ public class Environment {
 	}
 
 	public boolean disableUpdateCheck() {
-		return Boolean.getBoolean(DISABLE_UPDATE_CHECK_PROP_NAME);
+		return true; // Personal build: never check for updates.
 	}
 
 	public String getLicenseChainRequiredCn() {

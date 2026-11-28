@@ -89,6 +89,9 @@ public class UpdateChecker extends ScheduledService<UpdateInfo<?>> {
 	}
 
 	private void startCheckingForUpdates(Duration initialDelay) {
+		if (env.disableUpdateCheck()) {
+			return; // Personal build: never contact the update server.
+		}
 		cancel();
 		reset();
 		setDelay(initialDelay);

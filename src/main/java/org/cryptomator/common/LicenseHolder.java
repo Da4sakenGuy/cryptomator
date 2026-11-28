@@ -27,8 +27,9 @@ public class LicenseHolder {
 		this.settings = settings;
 		this.licenseChecker = licenseChecker;
 		this.validJwtClaims = new SimpleObjectProperty<>();
-		this.licenseSubject = validJwtClaims.map(DecodedJWT::getSubject);
-		this.validLicenseProperty = validJwtClaims.isNotNull();
+		// Personal build: always treated as licensed, no supporter certificate needed.
+		this.licenseSubject = validJwtClaims.map(DecodedJWT::getSubject).orElse("Personal build");
+		this.validLicenseProperty = Bindings.createBooleanBinding(() -> true);
 
 		Optional<DecodedJWT> claims = licenseChecker.check(settings.licenseKey.get());
 		validJwtClaims.set(claims.orElse(null));

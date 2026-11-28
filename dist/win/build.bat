@@ -1,9 +1,9 @@
 @echo off
 :: Default values for Cryptomator builds
-SET APPNAME="Cryptomator"
+SET APPNAME="Vaulted"
 SET MAIN_JAR_GLOB="cryptomator-*"
-SET UPGRADE_UUID="bda45523-42b1-4cae-9354-a45475ed4775"
-SET VENDOR="Skymatic GmbH"
+SET UPGRADE_UUID="30d3c0a9-0ad0-4703-81fe-49a74668129e"
+SET VENDOR="Personal build"
 SET FIRST_COPYRIGHT_YEAR=2016
 SET ABOUT_URL="https://cryptomator.org"
 SET UPDATE_URL="https://cryptomator.org/downloads/"

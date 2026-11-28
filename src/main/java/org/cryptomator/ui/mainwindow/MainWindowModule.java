@@ -41,7 +41,7 @@ abstract class MainWindowModule {
 	@MainWindowScoped
 	static Stage provideMainWindow(@PrimaryStage Stage stage, StageInitializer initializer, FxApplicationTerminator terminator, Lazy<TrayMenuComponent> trayMenu) {
 		initializer.accept(stage);
-		stage.setTitle("Cryptomator");
+		stage.setTitle("Vaulted");
 		stage.setMinWidth(650);
 		stage.setMinHeight(498);
 		stage.setOnCloseRequest(e -> {
